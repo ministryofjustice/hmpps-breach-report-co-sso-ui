@@ -324,7 +324,7 @@ export default function witnessDetailsRoutes(
           addressNotAvailable,
           roName: formatFullName(witnessDetails.name),
           displayAlternate: req.body.offenderAddressSelectOne === 'No',
-          witnessAvailability: screenInfo.find(si => si.fieldName === 'witness_availability')?.fieldText,
+          witnessAvailabilityHelp: screenInfo.find(si => si.fieldName === 'witness_availability')?.fieldText,
           roTelephoneNumber: cosso.roTelephoneNumber,
           roEmailAddress: cosso.roEmailAddress,
           roTelephoneNumberReadOnly: Boolean(witnessDetails.telephoneNumber),
